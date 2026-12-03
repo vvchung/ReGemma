@@ -1,4 +1,4 @@
-# 🧬 ReGemma: CellGemma-Powered Drug Repurposing for TNBC
+# 🧬 ReGemma: CellGemma-Powered Drug Repurposing for TNBC、HER2+、Luminal A
 
 [![Open In Colab](https://google.com)](https://google.com)
 [![Model](https://shields.io)](https://huggingface.co)

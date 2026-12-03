@@ -5,7 +5,7 @@
 [![Dataset](https://shields.io)](https://nature.com)
 [![License](https://shields.io)](https://opensource.org)
 
-> **用大型細胞語言模型解碼癌細胞基因語法，在 Colab 單卡 GPU 上加速三陰性乳癌（TNBC）的「老藥新用」精準篩選！**
+> **用大型細胞語言模型解碼癌細胞基因語法，在 Colab 單卡 GPU 上加速乳癌的「老藥新用」精準篩選！**
 
 ---
 
